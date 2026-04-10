@@ -1,0 +1,2 @@
+# Top-10-Read-Articles-in-International-Journal-on-Computational-Science-Applications-IJCSA-
+Computational science is interdisciplinary fields in which mathematical models are combined with scientific computing methods to study of a wide range of problems in science and engineering. Modeling and simulation tools find increasing applications not only in fundamental research, but also in real-world design and industry applications.
